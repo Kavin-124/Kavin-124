@@ -1,6 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="680" height="250" viewBox="0 0 680 250" role="img" aria-label="GitHub stats card, generated automatically">
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="250" viewBox="0 0 680 250" role="img" aria-label="GitHub stats for Kavin R">
+<style>
+.h{font:700 18px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif;fill:#67E8F9}
+.k{font:500 13.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif;fill:#CBD5E1}
+.v{font:700 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif;fill:#F8FAFC}
+.m{font:400 11px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif;fill:#64748B}
+.r{opacity:0;animation:in .6s ease-out forwards}
+.b{transform-box:fill-box;transform-origin:left;transform:scaleX(0);animation:g 1s ease-out forwards}
+@keyframes in{from{opacity:0;transform:translateX(-8px)}to{opacity:1;transform:none}}
+@keyframes g{to{transform:scaleX(1)}}
+</style>
 <rect x="1" y="1" width="678" height="248" rx="16" fill="#0B1120" stroke="#1D4ED8" stroke-opacity=".6" stroke-width="2"/>
-<style>.p{animation:b 1.6s ease-in-out infinite alternate}@keyframes b{from{opacity:.35}to{opacity:1}}</style>
-<text x="340" y="118" text-anchor="middle" class="p" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#67E8F9">Stats card generates on first run</text>
-<text x="340" y="148" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#94A3B8">Actions tab, "Generate GitHub Stats", Run workflow</text>
+<text x="30" y="40" class="h">GitHub Snapshot</text>
+<text x="380" y="40" class="h">Top Languages</text>
+<line x1="355" y1="22" x2="355" y2="212" stroke="#1E293B"/>
+<g class="r" style="animation-delay:0.00s"><circle cx="38" cy="87" r="4" fill="#22D3EE"/><text x="52" y="92" class="k">Contributions (last year)</text><text x="330" y="92" text-anchor="end" class="v">360</text></g><g class="r" style="animation-delay:0.15s"><circle cx="38" cy="121" r="4" fill="#22D3EE"/><text x="52" y="126" class="k">Public repos</text><text x="330" y="126" text-anchor="end" class="v">12</text></g><g class="r" style="animation-delay:0.30s"><circle cx="38" cy="155" r="4" fill="#22D3EE"/><text x="52" y="160" class="k">Followers</text><text x="330" y="160" text-anchor="end" class="v">4</text></g><g class="r" style="animation-delay:0.45s"><circle cx="38" cy="189" r="4" fill="#22D3EE"/><text x="52" y="194" class="k">Languages used</text><text x="330" y="194" text-anchor="end" class="v">10</text></g><g class="r" style="animation-delay:0.00s"><text x="380" y="78" class="k">Python</text><text x="640" y="78" text-anchor="end" class="k">36.2%</text><rect x="380" y="85" width="260" height="7" rx="3.5" fill="#1E293B"/><rect x="380" y="85" width="79.7" height="7" rx="3.5" fill="#3776AB" class="b" style="animation-delay:0.20s"/></g><g class="r" style="animation-delay:0.15s"><text x="380" y="108" class="k">TypeScript</text><text x="640" y="108" text-anchor="end" class="k">35.8%</text><rect x="380" y="115" width="260" height="7" rx="3.5" fill="#1E293B"/><rect x="380" y="115" width="78.8" height="7" rx="3.5" fill="#3178C6" class="b" style="animation-delay:0.32s"/></g><g class="r" style="animation-delay:0.30s"><text x="380" y="138" class="k">JavaScript</text><text x="640" y="138" text-anchor="end" class="k">15.3%</text><rect x="380" y="145" width="260" height="7" rx="3.5" fill="#1E293B"/><rect x="380" y="145" width="33.6" height="7" rx="3.5" fill="#F7DF1E" class="b" style="animation-delay:0.44s"/></g><g class="r" style="animation-delay:0.45s"><text x="380" y="168" class="k">CSS</text><text x="640" y="168" text-anchor="end" class="k">7.2%</text><rect x="380" y="175" width="260" height="7" rx="3.5" fill="#1E293B"/><rect x="380" y="175" width="15.8" height="7" rx="3.5" fill="#9D5BD2" class="b" style="animation-delay:0.56s"/></g><g class="r" style="animation-delay:0.60s"><text x="380" y="198" class="k">HTML</text><text x="640" y="198" text-anchor="end" class="k">3.7%</text><rect x="380" y="205" width="260" height="7" rx="3.5" fill="#1E293B"/><rect x="380" y="205" width="8.2" height="7" rx="3.5" fill="#E34F26" class="b" style="animation-delay:0.68s"/></g>
+<text x="30" y="236" class="m">Auto-updated daily - 16 Dec 2026</text>
 </svg>
