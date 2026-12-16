@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="56" viewBox="0 0 700 56" role="img" aria-label="Java, Spring Boot, JavaScript, Full Stack, Next.js, TypeScript, Prisma">
+<style>
+.l{font:500 22px 'Fira Code', 'SF Mono', Consolas, monospace;fill:#38BDF8;opacity:0;animation:cy 15s infinite}
+@keyframes cy{0%{opacity:0;transform:translateY(12px)}3%,17%{opacity:1;transform:none}20%{opacity:0;transform:translateY(-12px)}100%{opacity:0}}
+</style>
+<text x="350" y="36" text-anchor="middle" class="l" style="animation-delay:0s">Java  |  Spring Boot  |  JavaScript</text><text x="350" y="36" text-anchor="middle" class="l" style="animation-delay:3s">Full Stack Web Development</text><text x="350" y="36" text-anchor="middle" class="l" style="animation-delay:6s">Next.js  |  TypeScript  |  Prisma</text><text x="350" y="36" text-anchor="middle" class="l" style="animation-delay:9s">Emergency-tech &amp; real-time maps</text><text x="350" y="36" text-anchor="middle" class="l" style="animation-delay:12s">Solving DSA, one problem a day</text>
+</svg>

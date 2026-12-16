@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="250" viewBox="0 0 680 250" role="img" aria-label="GitHub stats card, generated automatically">
+<rect x="1" y="1" width="678" height="248" rx="16" fill="#0B1120" stroke="#1D4ED8" stroke-opacity=".6" stroke-width="2"/>
+<style>.p{animation:b 1.6s ease-in-out infinite alternate}@keyframes b{from{opacity:.35}to{opacity:1}}</style>
+<text x="340" y="118" text-anchor="middle" class="p" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#67E8F9">Stats card generates on first run</text>
+<text x="340" y="148" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#94A3B8">Actions tab, "Generate GitHub Stats", Run workflow</text>
+</svg>
